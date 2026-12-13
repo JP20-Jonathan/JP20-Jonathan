@@ -1,6 +1,6 @@
-# Hola, mi nombre es Jonathan y soy desarrollador de software en Medellín.
+# Hola, mi nombre es Jonathan.
 
-Trabajo con JavaScript, React, Node.js y MongoDB, también tengo bases en Java con Spring Boot y SQL. Me encanta construir herramientas que resuelven problemas reales: automatizaciones, integraciones y aplicaciones completas.
+Soy desarrollador de software en Medellín. Trabajo con JavaScript, React, Node.js y MongoDB, también tengo bases en Java con Spring Boot y SQL. Me encanta construir herramientas que resuelven problemas reales: automatizaciones, integraciones y aplicaciones completas.
 
 ## Estos son algunos de mis proyectos destacados.
 - **[Bolis Súper Fríos](https://github.com/JP20-Jonathan/bolis-super-frios)** — tienda en línea en producción para un negocio local, con API propia, PostgreSQL y panel de administración. [Ver sitio](https://bolis-super-frios.vercel.app)
